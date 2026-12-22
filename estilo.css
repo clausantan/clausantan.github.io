@@ -53,6 +53,7 @@ figcaption a{color:inherit}
 dt{color:var(--oscuro);font-weight:700}
 dd{margin:0}
 .tit{display:block}
+.adorno{display:block;width:min(560px,100%);height:auto;margin:34px auto 0}
 .libro{text-align:center;margin-bottom:34px}
 .libro p{margin:0 auto;max-width:600px;text-wrap:balance}
 .libro .lt{font-size:clamp(26px,4vw,34px);font-weight:700;line-height:1.25}
