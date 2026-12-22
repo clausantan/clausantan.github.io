@@ -45,8 +45,8 @@ p{margin:0 0 20px}
 .portada .sub{color:var(--gris);font-size:21px;margin:14px 0 0;text-wrap:balance}
 .portada .sub::after,.libro .ls::after{content:"";display:block;width:84px;height:2px;background:var(--verde);margin:28px auto}
 .dos{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:52px;align-items:center}
-figure{margin:0;width:min(360px,calc((100vh - 230px)*.738))}
-figure img{display:block;width:100%;height:auto}
+figure{margin:0}
+figure img{display:block;width:auto;height:auto;max-width:min(360px,100%);max-height:max(320px,calc(100vh - 230px))}
 figcaption{color:var(--gris);font-size:13px;line-height:1.4;margin-top:9px;text-align:left}
 figcaption a{color:inherit}
 .portada .inst{font-size:17px;margin-bottom:26px}
@@ -57,12 +57,13 @@ dt{color:var(--oscuro);font-weight:700}
 dd{margin:0}
 .tit{display:block}
 .adorno{display:block;width:min(560px,100%);height:auto;margin:34px auto 0}
+.adorno[src$=".jpg"]{width:min(680px,100%)}
 .libro{text-align:center;margin-bottom:34px}
 .libro p{margin:0 auto;max-width:600px;text-wrap:balance}
 .libro .lt{font-size:clamp(26px,4vw,34px);font-weight:700;line-height:1.25}
 .libro .ls{margin-top:8px}
 .nb{white-space:nowrap}
-@media(max-width:820px){.dos{grid-template-columns:minmax(0,1fr);gap:36px}figure{width:min(340px,100%);margin:auto}}
+@media(max-width:820px){.dos{grid-template-columns:minmax(0,1fr);gap:36px}figure img{margin:auto;max-height:none}}
 @media(max-width:600px){
  body{font-size:17px}header{padding-inline:16px;gap:14px}main{padding:0 18px}.marco{min-height:0}.cuerpo{padding:22px 0}
  .filas div{grid-template-columns:minmax(0,1fr);gap:0}
