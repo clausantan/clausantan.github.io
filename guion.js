@@ -4,6 +4,8 @@
   const marcos = [...document.querySelectorAll('.marco')], items = [...document.querySelectorAll('nav li')];
   const nav = document.querySelector('nav');
   const otro = document.getElementById('otro');
+  // La versión elegida con ES | EN se recuerda en este navegador para la próxima visita.
+  otro.addEventListener('click', () => { try { localStorage.setItem('idioma', otro.lang); } catch {} });
   let actual = 0;
   const marcar = () => {
     let n = 1;
